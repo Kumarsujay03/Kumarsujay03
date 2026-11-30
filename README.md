@@ -58,7 +58,7 @@ DeepLearning.AI Machine Learning, Deep Learning and NLP specialisations (2026) Â
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=c9d1d9)](https://linkedin.com/in/kumarsujay03)
 &nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=safari&logoColor=c9d1d9)](https://portfoliosujay.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=safari&logoColor=c9d1d9)](https://kumarsujay.com/)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=minutemailer&logoColor=c9d1d9)](mailto:hello@kumarsujay.com)
 
