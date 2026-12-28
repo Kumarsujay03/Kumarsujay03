@@ -40,7 +40,7 @@ Open to research engineer and ML engineer roles.
 |:--|:--|
 | [**libfprint-tod-elan0c7f**](https://github.com/Kumarsujay03/libfprint-tod-elan0c7f) | Linux fingerprint driver (C, libfprint TOD plugin) for the ELAN 04f3:0c7f sensor, which had no Linux support. |
 | [**wharfdrop**](https://github.com/Kumarsujay03/wharfdrop) | LAN file sharing between your own devices in Go: Bluetooth-style pairing, TLS 1.3, web UI and CLI. |
-| [**guardpost**](https://github.com/Kumarsujay03/guardpost) | Checks every git clone and npm/pip install for malware before it runs, plus weekly sweeps and boot audits. |
+| [**sentrix**](https://github.com/Kumarsujay03/sentrix) | Checks every git clone and npm/pip install for malware before it runs, plus weekly sweeps and boot audits. |
 | [**pairdesk**](https://github.com/Kumarsujay03/pairdesk) | Terminal messenger with consent-gated remote access, end-to-end encrypted, peer to peer. |
 | [**clipvault**](https://github.com/Kumarsujay03/clipvault) | Clipboard history for GNOME on Wayland in Rust/Tauri, about 5 MB idle. |
 | [**gh-compact**](https://github.com/Kumarsujay03/gh-compact) | gh extension that folds noisy GitHub releases and diagnoses failing CI. |
